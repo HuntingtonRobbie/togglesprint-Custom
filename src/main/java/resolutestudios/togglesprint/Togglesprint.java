@@ -5,7 +5,6 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;
-import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -16,7 +15,7 @@ public class Togglesprint implements ClientModInitializer {
 	public static final KeyMapping toggleKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
 			"key.togglesprint.toggle",
 			InputConstants.KEY_LCONTROL,
-			new KeyMapping.Category(Identifier.tryParse("togglesprint:togglesprint"))
+			KeyMapping.Category.MOVEMENT
 	));
 
 	@Override
