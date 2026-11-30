@@ -10,3 +10,4 @@ The fork keeps the original **MIT License** (see `LICENSE`). It was made for per
 ## What this fork changes
 - Ported to Minecraft 26.3 and moved from Yarn to Mojang names.
 - `build` no longer runs the upstream `deployMod` task, which copies jars into a launcher profile.
+- The Toggle Sprint keybind is listed under **Movement** instead of its own category.

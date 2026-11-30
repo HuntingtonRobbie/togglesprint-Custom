@@ -17,4 +17,4 @@ To use ToggleSprint, ensure you have the correct mod loader and API installed fo
 
 ## Verification
 
-The mod is functioning correctly if a new keybinding category labeled `togglesprint:togglesprint` appears in the Minecraft Controls menu.
+The mod is functioning correctly if a **Toggle Sprint** keybind appears under **Movement** in the Minecraft Controls menu.
